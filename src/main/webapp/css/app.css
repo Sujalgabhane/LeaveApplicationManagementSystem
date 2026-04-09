@@ -1,0 +1,187 @@
+:root {
+    --lp-primary: #6366f1;
+    --lp-primary-dark: #4f46e5;
+    --lp-accent: #22d3ee;
+    --lp-success: #10b981;
+    --lp-warning: #f59e0b;
+    --lp-danger: #ef4444;
+    --lp-surface: rgba(255, 255, 255, 0.06);
+    --lp-border: rgba(255, 255, 255, 0.12);
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+}
+
+.auth-body {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 45%, #312e81 100%);
+    min-height: 100vh;
+}
+
+.auth-card {
+    background: rgba(15, 23, 42, 0.75);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--lp-border);
+    border-radius: 1.25rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.45);
+}
+
+.auth-hero {
+    background: linear-gradient(145deg, rgba(99, 102, 241, 0.35), rgba(34, 211, 238, 0.15));
+    border-radius: 1rem;
+    border: 1px solid var(--lp-border);
+}
+
+.btn-gradient {
+    background: linear-gradient(90deg, var(--lp-primary), var(--lp-accent));
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-gradient:hover {
+    color: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 12px 24px rgba(99, 102, 241, 0.35);
+}
+
+.glass-nav {
+    background: rgba(15, 23, 42, 0.85) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--lp-border);
+}
+
+.brand-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--lp-accent), var(--lp-primary));
+    margin-right: 0.5rem;
+    vertical-align: middle;
+}
+
+.admin-dot {
+    background: linear-gradient(135deg, #fbbf24, #f97316);
+}
+
+.page-user {
+    background: linear-gradient(180deg, #0f172a 0%, #1e293b 40%, #0f172a 100%);
+    color: #e2e8f0;
+}
+
+.page-admin {
+    background: linear-gradient(180deg, #0c0a09 0%, #1c1917 50%, #0c0a09 100%);
+    color: #e7e5e4;
+}
+
+.stat-card {
+    background: var(--lp-surface);
+    border: 1px solid var(--lp-border);
+    border-radius: 1rem;
+    padding: 1.25rem 1.5rem;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(99, 102, 241, 0.45);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+}
+
+.table-shell {
+    background: rgba(15, 23, 42, 0.55);
+    border: 1px solid var(--lp-border);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.table-shell .table {
+    color: inherit;
+    margin-bottom: 0;
+}
+
+.table-shell thead th {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #94a3b8;
+    border-bottom-color: var(--lp-border);
+}
+
+.table-shell tbody tr {
+    transition: background 0.15s ease;
+}
+
+.table-shell tbody tr:hover {
+    background: rgba(99, 102, 241, 0.08);
+}
+
+.badge-status {
+    font-weight: 600;
+    font-size: 0.7rem;
+    padding: 0.35em 0.65em;
+    border-radius: 999px;
+}
+
+.status-pending {
+    background: rgba(245, 158, 11, 0.2);
+    color: #fbbf24;
+}
+
+.status-approved {
+    background: rgba(16, 185, 129, 0.2);
+    color: #34d399;
+}
+
+.status-rejected {
+    background: rgba(239, 68, 68, 0.2);
+    color: #fca5a5;
+}
+
+.form-control, .form-select {
+    background: rgba(15, 23, 42, 0.6);
+    border-color: var(--lp-border);
+    color: #f1f5f9;
+}
+
+.form-control:focus, .form-select:focus {
+    background: rgba(15, 23, 42, 0.85);
+    border-color: var(--lp-primary);
+    color: #fff;
+    box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.25);
+}
+
+.form-select option {
+    background: #1e293b;
+    color: #f8fafc;
+}
+
+.admin-hero {
+    background: linear-gradient(120deg, rgba(251, 191, 36, 0.12), rgba(249, 115, 22, 0.08));
+    border: 1px solid rgba(251, 191, 36, 0.25);
+    border-radius: 1rem;
+}
+
+.link-muted {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.link-muted:hover {
+    color: #e2e8f0;
+}
